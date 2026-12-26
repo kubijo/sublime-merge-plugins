@@ -61,3 +61,6 @@
 [submodule "renode-syntax"]
 	path = renode-syntax
 	url = https://github.com/kubijo/renode-syntax
+[submodule "sublime-kotlin"]
+	path = sublime-kotlin
+	url = https://github.com/guille/sublime-kotlin
