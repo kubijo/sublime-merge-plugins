@@ -64,3 +64,6 @@
 [submodule "sublime-kotlin"]
 	path = sublime-kotlin
 	url = https://github.com/guille/sublime-kotlin
+[submodule "sublime-swift"]
+	path = sublime-swift
+	url = https://github.com/hanguokai/sublime-swift
